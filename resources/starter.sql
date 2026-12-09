@@ -1,0 +1,10 @@
+CREATE TABLE tblCompYear (YearID INTEGER PRIMARY KEY, CompYear INTEGER);
+CREATE TABLE tblSchool (SchoolID TEXT PRIMARY KEY, SchoolName TEXT);
+CREATE TABLE tblJudge (JudgeID INTEGER PRIMARY KEY, JudgeSurname TEXT, JudgeForename TEXT, JudgePostcode TEXT);
+CREATE TABLE tblReg (RegID INTEGER PRIMARY KEY, YearID INTEGER REFERENCES tblCompYear(YearID), SchoolID TEXT REFERENCES tblSchool(SchoolID), Comments TEXT);
+CREATE TABLE tblFinal (RegID INTEGER REFERENCES tblReg(RegID), JudgeID INTEGER REFERENCES tblJudge(JudgeID), Points INTEGER, PRIMARY KEY(RegID,JudgeID));
+INSERT INTO tblCompYear VALUES (1,2025),(2,2026);
+INSERT INTO tblSchool VALUES ('S1','Alder Academy'),('S2','Birch School'),('S3','Cedar College'),('S4','Dale Academy'),('S5','Elm School');
+INSERT INTO tblJudge VALUES (1,'Patel','Asha','AB1 2CD'),(2,'Jones','Ellis','GL1 2AB'),(3,'Reed','Morgan','ZZ9 9ZZ');
+INSERT INTO tblReg VALUES (101,2,'S1',NULL),(102,2,'S2',NULL),(103,2,'S3',NULL),(104,2,'S4',NULL),(105,2,'S5',NULL);
+INSERT INTO tblFinal VALUES (101,1,8),(101,2,9),(101,3,8),(102,1,9),(102,2,10),(102,3,9),(103,1,7),(103,2,8),(103,3,8),(104,1,6),(104,2,7),(104,3,8),(105,1,8),(105,2,8),(105,3,8);
