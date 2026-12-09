@@ -1,0 +1,8 @@
+OPERATION CHOIR — ORIGINAL PRACTICE PAPER
+BTEC Level 3 Year 1 | Unit 2 Part B | 120 minutes
+Independent training exercise, not a Pearson examination paper.
+Scenario: A regional school music festival needs a judge registration interface and a winner announcement interface. Use the fictional starter database. Do not change table structures.
+Activity 6 (14 indicative marks; 70 minutes): Build an input form for judges that opens empty, requires surname and forename, rejects postcodes outside AA9 9AA (uppercase), appends valid records, confirms saving and clears fields. Build a second form displaying latest year, winning school by total points, total, highest, lowest and mean points automatically. Allow entry of a comment on the winning registration; no added validation or automated save routine on this form. Capture genuine Access form/design views, query design/results and code.
+Activity 7 (6 indicative marks; 20 minutes): Test opening readiness, missing surname, missing forename, invalid postcode and valid digit boundaries, successful save and clearing, and independently verified winner results. Record expected and actual results, screenshots, and corrections/retests when necessary.
+Activity 8 (6 indicative marks; 20 minutes): Evaluate both interfaces against the requirements, using evidence to judge quality, performance and usability. Discuss limitations and justified improvements.
+Allow 10 minutes to read. Submit three evidence PDFs and your completed database via your lecturer's designated channel. No official marks are assigned by this website.
