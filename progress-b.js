@@ -1,0 +1,2 @@
+'use strict';
+(()=>{const aside=document.querySelector('aside');if(!aside||!window.ChoirEnhanced)return;const wrap=document.createElement('div');aside.append(wrap);ChoirEnhanced.attach(wrap);const refresh=()=>{wrap.hidden=document.getElementById('mode').value==='exam';ChoirEnhanced.refresh()};document.addEventListener('change',refresh);document.addEventListener('click',()=>setTimeout(refresh,0));window.addEventListener('storage',refresh);refresh()})();
